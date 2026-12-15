@@ -1,0 +1,27 @@
+{% import 'components/form/fields_macros.html.twig' as fields %}
+
+{{ fields.textField('name', item.fields['name'], __('Título', 'avisologin'), {
+   'required': true
+}) }}
+
+{{ fields.dropdownYesNo('is_active', item.fields['is_active'], __('Ativo', 'avisologin')) }}
+
+{{ fields.datetimeField('begin_date', item.fields['begin_date'], __('Exibir a partir de', 'avisologin')) }}
+
+{{ fields.datetimeField('end_date', item.fields['end_date'], __('Exibir até', 'avisologin')) }}
+
+{{ fields.dropdownArrayField('display_mode', item.fields['display_mode'], modes, __('Modo de exibição', 'avisologin')) }}
+
+{{ fields.dropdownArrayField('profiles', '', profiles, __('Perfis que verão o aviso', 'avisologin'), {
+   'multiple': true,
+   'values': profile_ids,
+   'helper': __('Se nenhum perfil for escolhido, o aviso vale para o perfil Self-Service e para os perfis de interface simplificada.', 'avisologin')
+}) }}
+
+{{ fields.textareaField('content', content, __('Mensagem', 'avisologin'), {
+   'enable_richtext': true,
+   'enable_images': false,
+   'enable_fileupload': false,
+   'full_width': true,
+   'rows': 12
+}) }}

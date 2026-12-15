@@ -1,0 +1,23 @@
+.plugin-avisologin-modal {
+    z-index: 2000;
+}
+
+.plugin-avisologin-modal .modal-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.plugin-avisologin-modal .avisologin-content {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.plugin-avisologin-modal .avisologin-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.plugin-avisologin-modal .form-check-label {
+    cursor: pointer;
+    user-select: none;
+}
